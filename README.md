@@ -17,6 +17,7 @@ This is where I share the code from my videos, so you can build the projects you
 | [Node-RED + Mosquitto MQTT on Windows](Industrial_Automation/NodeRED_MQTT_Windows) | Native Windows install (no Docker), the Mosquitto "local only mode" trap and its fix, and a live Node-RED Dashboard 2.0 |
 | [InfluxDB 3 + Grafana on Windows](Industrial_Automation/InfluxDB3_Grafana_Windows) | Native Windows install (no Docker): the "not authenticated" screen, the PowerShell token trap, Grafana's TLS error, and a live dashboard |
 | [YOLO26 on Jetson (JetPack 7.2)](Jetson/YOLO26_Install) | Install YOLO26 on a Jetson Orin Nano with JetPack 7.2 and TensorRT: 23 ms → 3.5 ms, plus the PyTorch fix for Orin |
+| [YOLO26 Parts Counter on Jetson](Jetson/YOLO26_Parts_Counter) | Train YOLO26 on your own parts on a Jetson Orin Nano: guided capture, auto-labelling, 14.8 min training, 3.7 ms TensorRT, colour by HSV |
 | [Virtual Machine (Modbus TCP)](Industrial_Automation/Virtual_Machine) | A packaging machine in pure Python that talks Modbus TCP: jams, changeovers, scrap and a true OEE report. No PLC or hardware needed |
 
 _More coming soon: Build a Factory Monitoring System from Scratch (Node-RED, InfluxDB, Grafana, OEE), SO-101 robot arm with LeRobot, PLC training with Machines Simulator._

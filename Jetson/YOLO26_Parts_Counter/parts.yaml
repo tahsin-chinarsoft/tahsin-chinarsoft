@@ -1,0 +1,8 @@
+# dataset/parts.yaml  (paths relative to this file)
+path: .
+train: train.txt     # list of image paths, one per line
+val: val.txt
+names:
+  0: button
+  1: magnet
+  2: plate
