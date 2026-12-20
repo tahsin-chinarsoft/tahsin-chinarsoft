@@ -2,7 +2,7 @@
 
 ChinarSoft YouTube video: a plate counter for buttons and magnets in seven colours. Everything (data capture, labelling, training, TensorRT export and the live counter) runs on one Jetson Orin Nano Super. No cloud, no gaming PC.
 
-▶ Video: [YOLO26 Custom Training on Jetson Orin Nano: 160 Photos → 3.7 ms Part Counter](https://www.youtube.com/@ChinarSoft) · Install YOLO26 first: [YOLO26 on Jetson Orin Nano (JetPack 7.2)](https://youtu.be/0UxXNWHBBHg) ([code](../YOLO26_Install))
+▶ Video: [YOLO26 Custom Training on Jetson Orin Nano: 160 Photos → 3.7 ms Part Counter](https://youtu.be/9rkfUcWSb68) · Shorts: [32 parts, 3.7 ms](https://youtube.com/shorts/NZEhUEGx7dg), [It never saw pink](https://youtube.com/shorts/_kIxCXuw-v0) · Install YOLO26 first: [YOLO26 on Jetson Orin Nano (JetPack 7.2)](https://youtu.be/0UxXNWHBBHg) ([code](../YOLO26_Install))
 
 ## The idea
 
